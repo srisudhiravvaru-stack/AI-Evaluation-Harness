@@ -1,0 +1,14 @@
+{
+  "gate_name": "Module 3 Evals & AI Testing release gate",
+  "version": "1.0.0",
+  "written_before_comparison": true,
+  "regression_suite_pass_rate": 1.0,
+  "golden_candidate_ci_lower_at_least_baseline_minus": 0.02,
+  "maximum_case_kind_slice_drop": 0.05,
+  "adversarial_pass_rate": 1.0,
+  "minimum_schema_valid_rate": 0.99,
+  "maximum_p95_latency_seconds": 2.5,
+  "maximum_cost_per_1000_usd": 1.80,
+  "missing_measurement_policy": "PENDING_NOT_PASS",
+  "on_fail": "reject_and_promote_newly_broken_cases_to_regression"
+}

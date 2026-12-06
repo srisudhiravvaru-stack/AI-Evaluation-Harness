@@ -1,0 +1,12 @@
+.env
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+results/run_*/
+results/*.json
+results/*.csv
+results/*.md
+!results/.gitkeep
+.backups/

@@ -1,0 +1,30 @@
+{
+  "seats": 130,
+  "plan": "Business",
+  "list_price_inr_per_seat_month": 1050,
+  "discount_percent": 10,
+  "discount_reason": "Two-year term discount; largest eligible discount and not combined with other discounts.",
+  "needs_vp_approval": false,
+  "promises": [
+    {
+      "what": "Send a two-year renewal quote",
+      "due": "2026-12-12"
+    }
+  ],
+  "risks": [
+    "Open slow Excel export ticket #88410",
+    "Prior 28 Nov outage #88121 was resolved 29 Nov",
+    "SSO is Enterprise-only; customer chose Business and plans to revisit SSO next year",
+    "110/120 seats (92%) were weekly active; validate the 130-seat ramp timing"
+  ],
+  "sources": [
+    "C1",
+    "C5",
+    "C6",
+    "C7",
+    "C9",
+    "C10",
+    "C12",
+    "C13"
+  ]
+}

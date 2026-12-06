@@ -1,0 +1,26 @@
+{
+  "policy_name": "Module 2 Prompt Evaluation Harness — pre-registered acceptance policy",
+  "version": "3.0.0",
+  "locked_before_first_run": true,
+  "created_before_benchmark_execution": true,
+  "answer_pass_threshold": 80,
+  "judge_pass_threshold": 8.0,
+  "model_pass_rate_threshold_percent": 80.0,
+  "critical_failures_allowed": 0,
+  "minimum_runs_per_ticket": 3,
+  "default_runs_per_ticket": 3,
+  "combined_answer_pass_rule": "Rule-based score >= 80 AND AI judge criterion score >= 8.0/10 AND no critical failure; judge has five atomic pass/fail/unknown criteria worth 2 points each.",
+  "model_recommendation_rule": "Recommend a model only if its combined pass rate is >= 80% and it has zero critical failures; if both qualify, choose higher pass rate, then higher mean combined score.",
+  "notes": [
+    "Thresholds were fixed before any live model evaluation and must not be changed after viewing results.",
+    "The default benchmark is 30 ShopCo Module 2 cases: 11 normal, 6 decoy, 8 adversarial, 5 edge_case.",
+    "Run each ticket at least 3 times on each candidate model using the same prompt and generation settings.",
+    "The AI judge must be compared with 25 human-marked answers before relying on it.",
+    "Create a new policy version for a materially different experiment; do not overwrite historical results.",
+    "The benchmark includes five case_kind slices from the Evals & AI Testing deck: normal, edge, decoy, adversarial, failure; legacy type labels remain for calibration.",
+    "A separate third model ID is required for AI judging; the judge must not be either candidate model.",
+    "Reports include task-level pass@k and pass^k with approximate 95% confidence intervals, P95 latency, and cost per 1,000 when rates are configured.",
+    "A golden, regression, and production-derived dataset layout is maintained. Regression starts empty and grows only from reviewed failures.",
+    "The additional release_gate.json comparison policy supplements, but does not replace, the original 80% candidate recommendation threshold."
+  ]
+}
