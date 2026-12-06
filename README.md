@@ -58,33 +58,6 @@ The Module 3 comparison gate is in `config/release_gate.json`. When comparing a 
 
 A missing baseline, absent regression suite or unavailable cost measurement is **PENDING, not PASS**. This release gate supplements—not silently replaces—the original 80% answer-level model recommendation criterion.
 
-## Installation on Windows
-
-1. Download `Install-PromptEvalHarness.ps1` and `Prompt-Evaluation-Harness-Project.zip` into the same folder.
-2. Create an empty GitHub repository if you intend to push during installation. Authenticate using `gh auth login` or Git Credential Manager.
-3. In PowerShell:
-
-   ```powershell
-   Set-ExecutionPolicy -Scope Process Bypass -Force
-   .\Install-PromptEvalHarness.ps1 `
-     -ProjectPath "$HOME\Prompt-Evaluation-Harness" `
-     -GitHubRepo "https://github.com/YOUR-USERNAME/prompt-evaluation-harness.git" `
-     -OpenVSCode
-   ```
-
-   Omit `-GitHubRepo` to make a local Git commit only. The installer does not create the GitHub repository or store credentials.
-
-4. Open `.env` and set the API keys and model IDs. The project uses:
-   - Candidate A: Gemini 3.8 Flash via Google AI Studio.
-   - Candidate B: OpenAI GPT-OSS 20B via Groq.
-   - Independent judge: OpenAI GPT-OSS 120B via Groq.
-
-   The judge must be a **third model ID**, distinct from both candidates. The default judge is intentionally not the same model as either candidate, so it does not grade its own output. Confirm models are enabled in your provider account before running; provider catalogues and access can change.
-
-   API keys: [Google AI Studio](https://aistudio.google.com/apikey) and [Groq Console](https://console.groq.com/keys).
-
-5. Candidate token prices are optional. Set both input and output rates (USD per 1 million tokens) for each candidate in `.env` to report cost per 1,000 outputs. If omitted, cost is shown as `not configured`, never guessed. The displayed candidate generation cost excludes separate judge calls.
-
 ## Run the benchmark
 
 ```powershell
