@@ -1,5 +1,6 @@
 from __future__ import annotations
 
+import contextvars
 import json
 import os
 import re
@@ -25,6 +26,15 @@ class ProviderResult:
 _LAST_REQUEST_AT: dict[str, float] = {}
 _PACING_LOCK = threading.Lock()
 _TRANSIENT_STATUSES = {408, 425, 429, 500, 502, 503, 504}
+
+
+_DAILY_TOKEN_QUOTA_BLOCKED: dict[str, str] = {}
+
+_RETRY_COUNTER: contextvars.ContextVar[int] = contextvars.ContextVar("provider_retry_counter", default=0)
+
+def get_retry_count() -> int:
+    """Return retries used by the most recent call_text_with_metadata/call_text in this context."""
+    return _RETRY_COUNTER.get()
 
 
 def _env_float(name: str, default: float, minimum: float = 0.0) -> float:
@@ -92,7 +102,20 @@ def _response_detail(response: httpx.Response) -> str:
     return body[:1800] + suffix
 
 
+def _is_daily_token_quota_error(response: httpx.Response) -> bool:
+    """Recognize non-recoverable daily token quota 429s (for example, Groq TPD)."""
+    if response.status_code != 429:
+        return False
+    body = (response.text or "").casefold()
+    return any(marker in body for marker in (
+        "tokens per day", "token per day", "daily token quota", "daily tokens quota", "(tpd)",
+    ))
+
+
 def _request_with_retry(provider: str, client: httpx.Client, method: str, url: str, **kwargs) -> dict:
+    quota_key = provider.casefold()
+    if quota_key in _DAILY_TOKEN_QUOTA_BLOCKED:
+        raise RuntimeError(_DAILY_TOKEN_QUOTA_BLOCKED[quota_key])
     fallback_retries = int(_env_float("PROVIDER_MAX_RETRIES", 4, 0))
     max_retries = int(_env_float(f"{provider.upper()}_MAX_RETRIES", fallback_retries, 0))
     base_delay = _env_float("RETRY_BASE_SECONDS", 2.0)
@@ -105,10 +128,19 @@ def _request_with_retry(provider: str, client: httpx.Client, method: str, url: s
             response = client.request(method, url, **kwargs)
             if response.status_code in _TRANSIENT_STATUSES:
                 detail = _response_detail(response)
+                if _is_daily_token_quota_error(response):
+                    message = (
+                        f"Provider {provider} daily token quota is exhausted (HTTP 429 / TPD). "
+                        "The provider rejects further requests until its quota window resets; "
+                        f"automatic retries are disabled for this provider in this process. {detail}"
+                    )
+                    _DAILY_TOKEN_QUOTA_BLOCKED[provider.casefold()] = message
+                    raise RuntimeError(message)
                 if attempt >= max_retries:
                     raise RuntimeError(
                         f"Provider {provider} HTTP {response.status_code} after {attempt + 1} attempts: {detail}"
                     )
+                _RETRY_COUNTER.set(_RETRY_COUNTER.get() + 1)
                 retry_after = _retry_after_seconds(response)
                 backoff = min(max_delay, base_delay * (2 ** attempt))
                 delay = min(max_delay, retry_after if retry_after is not None else backoff)
@@ -128,6 +160,7 @@ def _request_with_retry(provider: str, client: httpx.Client, method: str, url: s
             if attempt >= max_retries:
                 break
             delay = min(max_delay, base_delay * (2 ** attempt))
+            _RETRY_COUNTER.set(_RETRY_COUNTER.get() + 1)
             print(f"[retry] {provider} network/timeout error; waiting {delay:.1f}s "
                   f"before attempt {attempt + 2}/{max_retries + 1}.")
             time.sleep(delay)
@@ -215,6 +248,7 @@ def call_text_with_metadata(provider: str, model: str, api_key: str, system_text
                             max_output_tokens: int = 1800,
                             response_format: dict | None = None) -> ProviderResult:
     provider = provider.lower()
+    _RETRY_COUNTER.set(0)
     started = time.perf_counter()
     with httpx.Client(timeout=timeout) as client:
         if provider == "gemini":
@@ -237,25 +271,43 @@ def call_text_with_metadata(provider: str, model: str, api_key: str, system_text
                                   usage.get("total_tokens"), data.get("status"),
                                   round((time.perf_counter()-started)*1000))
 
-        if provider == "groq":
+        if provider in {"groq", "nvidia"}:
             payload = {
                 "model": model,
                 "messages": [{"role": "system", "content": system_text}, {"role": "user", "content": user_text}],
-                "temperature": temperature, "max_completion_tokens": max_output_tokens,
+                "temperature": temperature,
             }
+            if provider == "groq":
+                payload["max_completion_tokens"] = max_output_tokens
+            else:
+                # NVIDIA NIM's OpenAI-compatible Chat Completions API uses max_tokens.
+                payload["max_tokens"] = max_output_tokens
+                # Nemotron 3.5 Lightning enables reasoning by default. Disable it so the
+                # configured max_tokens budget is available for the user-facing answer.
+                payload["chat_template_kwargs"] = {"enable_thinking": False}
             if response_format is not None:
                 payload["response_format"] = response_format
-                judge_effort = os.getenv("JUDGE_REASONING_EFFORT", "low").strip().lower()
-                if judge_effort in {"low", "medium", "high"}:
-                    payload["reasoning_effort"] = judge_effort
+                if provider == "groq":
+                    judge_effort = os.getenv("JUDGE_REASONING_EFFORT", "low").strip().lower()
+                    if judge_effort in {"low", "medium", "high"}:
+                        payload["reasoning_effort"] = judge_effort
+            endpoint = (
+                "https://api.groq.com/openai/v1/chat/completions"
+                if provider == "groq"
+                else "https://integrate.api.nvidia.com/v1/chat/completions"
+            )
             data = _request_with_retry(
-                provider, client, "POST", "https://api.groq.com/openai/v1/chat/completions",
+                provider, client, "POST", endpoint,
                 headers={"Authorization": f"Bearer {api_key}", "Content-Type": "application/json"}, json=payload)
             try:
-                text = data["choices"][0]["message"]["content"].strip()
+                message = data["choices"][0]["message"]
+                text = message.get("content")
                 finish = data["choices"][0].get("finish_reason")
-            except (KeyError, IndexError, TypeError, AttributeError) as exc:
-                raise RuntimeError("Groq response contained no message text.") from exc
+                if not isinstance(text, str) or not text.strip():
+                    raise ValueError("empty message content")
+                text = text.strip()
+            except (KeyError, IndexError, TypeError, AttributeError, ValueError) as exc:
+                raise RuntimeError(f"{provider.title()} response contained no message text.") from exc
             usage = data.get("usage") or {}
             return ProviderResult(text, usage.get("prompt_tokens"), usage.get("completion_tokens"),
                                   usage.get("total_tokens"), finish, round((time.perf_counter()-started)*1000))

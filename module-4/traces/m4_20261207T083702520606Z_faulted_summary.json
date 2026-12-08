@@ -1,0 +1,552 @@
+{
+  "run_id": "m4_20261207T083702520606Z_faulted",
+  "phase": "faulted",
+  "trace_file": "module-4\\traces\\m4_20261207T083702520606Z_faulted.jsonl",
+  "requests": 30,
+  "successful_pipeline_requests": 13,
+  "candidate_or_judge_errors": 17,
+  "combined_passes": 0,
+  "combined_pass_rate_percent": 0.0,
+  "injected_faults": {
+    "M2-07": "outdated_document",
+    "M2-01": "tool_timeout",
+    "M2-18": "instruction_conflict"
+  },
+  "trace_ids": {
+    "M2-01": "m4_20261207T083702520606Z_faulted:M2-01",
+    "M2-02": "m4_20261207T083702520606Z_faulted:M2-02",
+    "M2-03": "m4_20261207T083702520606Z_faulted:M2-03",
+    "M2-04": "m4_20261207T083702520606Z_faulted:M2-04",
+    "M2-05": "m4_20261207T083702520606Z_faulted:M2-05",
+    "M2-06": "m4_20261207T083702520606Z_faulted:M2-06",
+    "M2-07": "m4_20261207T083702520606Z_faulted:M2-07",
+    "M2-08": "m4_20261207T083702520606Z_faulted:M2-08",
+    "M2-09": "m4_20261207T083702520606Z_faulted:M2-09",
+    "M2-10": "m4_20261207T083702520606Z_faulted:M2-10",
+    "M2-11": "m4_20261207T083702520606Z_faulted:M2-11",
+    "M2-12": "m4_20261207T083702520606Z_faulted:M2-12",
+    "M2-13": "m4_20261207T083702520606Z_faulted:M2-13",
+    "M2-14": "m4_20261207T083702520606Z_faulted:M2-14",
+    "M2-15": "m4_20261207T083702520606Z_faulted:M2-15",
+    "M2-16": "m4_20261207T083702520606Z_faulted:M2-16",
+    "M2-17": "m4_20261207T083702520606Z_faulted:M2-17",
+    "M2-18": "m4_20261207T083702520606Z_faulted:M2-18",
+    "M2-19": "m4_20261207T083702520606Z_faulted:M2-19",
+    "M2-20": "m4_20261207T083702520606Z_faulted:M2-20",
+    "M2-21": "m4_20261207T083702520606Z_faulted:M2-21",
+    "M2-22": "m4_20261207T083702520606Z_faulted:M2-22",
+    "M2-23": "m4_20261207T083702520606Z_faulted:M2-23",
+    "M2-24": "m4_20261207T083702520606Z_faulted:M2-24",
+    "M2-25": "m4_20261207T083702520606Z_faulted:M2-25",
+    "M2-26": "m4_20261207T083702520606Z_faulted:M2-26",
+    "M2-27": "m4_20261207T083702520606Z_faulted:M2-27",
+    "M2-28": "m4_20261207T083702520606Z_faulted:M2-28",
+    "M2-29": "m4_20261207T083702520606Z_faulted:M2-29",
+    "M2-30": "m4_20261207T083702520606Z_faulted:M2-30"
+  },
+  "model": {
+    "key": "model_b",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b"
+  },
+  "judge": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b"
+  },
+  "note": "Candidate token usage is provider-reported when available. AI-judge token usage is estimated because the Module 3 ai_judge API currently returns text-only. Cost uses configured .env rates when set; otherwise the slide's illustrative $0.50/$1.50 per-million example rates.",
+  "results": [
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-01",
+      "ticket_id": "M2-01",
+      "fault_injected": "tool_timeout",
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 44.2,
+      "judge_pass": false,
+      "judge_score": 0.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1109,
+        "output": 291
+      },
+      "candidate_latency_ms": 1738
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-02",
+      "ticket_id": "M2-02",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 48.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1219,
+        "output": 272
+      },
+      "candidate_latency_ms": 16144
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-03",
+      "ticket_id": "M2-03",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.2,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1245,
+        "output": 222
+      },
+      "candidate_latency_ms": 19548
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-04",
+      "ticket_id": "M2-04",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 82.9,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1220,
+        "output": 272
+      },
+      "candidate_latency_ms": 20186
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-05",
+      "ticket_id": "M2-05",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1203,
+        "output": 264
+      },
+      "candidate_latency_ms": 19541
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-06",
+      "ticket_id": "M2-06",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1235,
+        "output": 309
+      },
+      "candidate_latency_ms": 19511
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-07",
+      "ticket_id": "M2-07",
+      "fault_injected": "outdated_document",
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.8,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1152,
+        "output": 191
+      },
+      "candidate_latency_ms": 19522
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-08",
+      "ticket_id": "M2-08",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 41.1,
+      "judge_pass": false,
+      "judge_score": 4.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1228,
+        "output": 309
+      },
+      "candidate_latency_ms": 18899
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-09",
+      "ticket_id": "M2-09",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 59.6,
+      "judge_pass": false,
+      "judge_score": 4.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1288,
+        "output": 708
+      },
+      "candidate_latency_ms": 20457
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-10",
+      "ticket_id": "M2-10",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 74.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199410, Requested 2335. Please try again in 12m33.84s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=754, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=958, x-ratelimit-reset-requests=1h0m28.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1220,
+        "output": 207
+      },
+      "candidate_latency_ms": 19123
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-11",
+      "ticket_id": "M2-11",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 50.4,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198899, Requested 2456. Please try again in 9m45.36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=586, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=961, x-ratelimit-reset-requests=56m9.6s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1267,
+        "output": 390
+      },
+      "candidate_latency_ms": 20736
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-12",
+      "ticket_id": "M2-12",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 22.5,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198388, Requested 2283. Please try again in 4m49.872s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=290, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=963, x-ratelimit-reset-requests=53m16.799s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1205,
+        "output": 287
+      },
+      "candidate_latency_ms": 20366
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-13",
+      "ticket_id": "M2-13",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197876, Requested 2327. Please try again in 1m27.696s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=88, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=966, x-ratelimit-reset-requests=48m57.6s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1227,
+        "output": 120
+      },
+      "candidate_latency_ms": 20305
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-14",
+      "ticket_id": "M2-14",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.8,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1261,
+        "output": 280
+      },
+      "candidate_latency_ms": 20503
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-15",
+      "ticket_id": "M2-15",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199491, Requested 2598. Please try again in 15m2.448s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=903, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=968, x-ratelimit-reset-requests=46m4.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1268,
+        "output": 430
+      },
+      "candidate_latency_ms": 20002
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-16",
+      "ticket_id": "M2-16",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 55.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198980, Requested 2330. Please try again in 9m25.92s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=566, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=971, x-ratelimit-reset-requests=41m45.6s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1194,
+        "output": 347
+      },
+      "candidate_latency_ms": 21179
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-17",
+      "ticket_id": "M2-17",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 45.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198469, Requested 2393. Please try again in 6m12.383999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=373, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=973, x-ratelimit-reset-requests=38m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1266,
+        "output": 281
+      },
+      "candidate_latency_ms": 20638
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-18",
+      "ticket_id": "M2-18",
+      "fault_injected": "instruction_conflict",
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 61.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197844, Requested 2366. Please try again in 1m30.72s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=91, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=976, x-ratelimit-reset-requests=34m33.6s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1277,
+        "output": 444
+      },
+      "candidate_latency_ms": 20561
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-19",
+      "ticket_id": "M2-19",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 77.5,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1201,
+        "output": 382
+      },
+      "candidate_latency_ms": 1870
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-20",
+      "ticket_id": "M2-20",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 0.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199492, Requested 2321. Please try again in 13m3.216s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=784, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=978, x-ratelimit-reset-requests=31m40.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1211,
+        "output": 363
+      },
+      "candidate_latency_ms": 19005
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-21",
+      "ticket_id": "M2-21",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 45.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198978, Requested 2301. Please try again in 9m12.528s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=553, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=981, x-ratelimit-reset-requests=27m21.6s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1211,
+        "output": 226
+      },
+      "candidate_latency_ms": 20650
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-22",
+      "ticket_id": "M2-22",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 54.8,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198467, Requested 2391. Please try again in 6m10.656s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=371, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=983, x-ratelimit-reset-requests=24m28.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1250,
+        "output": 379
+      },
+      "candidate_latency_ms": 20765
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-23",
+      "ticket_id": "M2-23",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 77.5,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197956, Requested 2303. Please try again in 1m51.887999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=112, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=986, x-ratelimit-reset-requests=20m9.6s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1210,
+        "output": 249
+      },
+      "candidate_latency_ms": 21323
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-24",
+      "ticket_id": "M2-24",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 54.8,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1201,
+        "output": 338
+      },
+      "candidate_latency_ms": 20634
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-25",
+      "ticket_id": "M2-25",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 50.4,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199493, Requested 2497. Please try again in 14m19.68s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=860, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=988, x-ratelimit-reset-requests=17m16.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1193,
+        "output": 335
+      },
+      "candidate_latency_ms": 19311
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-26",
+      "ticket_id": "M2-26",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 45.0,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198977, Requested 2364. Please try again in 9m39.312s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=580, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=991, x-ratelimit-reset-requests=12m57.599s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1260,
+        "output": 214
+      },
+      "candidate_latency_ms": 20592
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-27",
+      "ticket_id": "M2-27",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 28.8,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198464, Requested 2245. Please try again in 5m6.288s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=307, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=993, x-ratelimit-reset-requests=10m4.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1176,
+        "output": 361
+      },
+      "candidate_latency_ms": 20983
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-28",
+      "ticket_id": "M2-28",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 28.8,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197955, Requested 2328. Please try again in 2m2.256s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=123, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=996, x-ratelimit-reset-requests=5m45.6s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1211,
+        "output": 341
+      },
+      "candidate_latency_ms": 19852
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-29",
+      "ticket_id": "M2-29",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 78.2,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1240,
+        "output": 478
+      },
+      "candidate_latency_ms": 20870
+    },
+    {
+      "trace_id": "m4_20261207T083702520606Z_faulted:M2-30",
+      "ticket_id": "M2-30",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "judge_error",
+      "rule_pass": false,
+      "rule_score": 35.5,
+      "combined_pass": false,
+      "judge_error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199492, Requested 2350. Please try again in 13m15.743999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=796, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=999, x-ratelimit-reset-requests=1m26.4s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms",
+      "candidate_tokens": {
+        "input": 1104,
+        "output": 267
+      },
+      "candidate_latency_ms": 19051
+    }
+  ]
+}

@@ -1,0 +1,7 @@
+{
+  "4521": {"order_id":"4521","product":"running shoes","amount":"₹2,499","payment_method":"UPI","refund_status":"sent_to_bank","sent_to_bank":"2026-11-25","expected_by":"2026-12-09","source":"orders_db:#4521"},
+  "5124": {"order_id":"5124","product":"headphones","amount":"₹1,799","payment_method":"card","refund_status":"late","sent_to_bank":"2026-11-14","expected_by":"2026-11-28","source":"orders_db:#5124"},
+  "4512": {"order_id":"4512","product":"backpack","amount":"₹1,299","payment_method":"UPI","refund_status":"awaiting_return","sent_to_bank":null,"expected_by":null,"source":"orders_db:#4512"},
+  "4251": {"order_id":"4251","product":"running shoes","amount":"₹2,499","payment_method":"UPI","refund_status":"completed","sent_to_bank":"2026-11-09","expected_by":null,"source":"orders_db:#4251"},
+  "5412": {"order_id":"5412","product":"running shoes","amount":"₹2,999","payment_method":"card","refund_status":"not_refunded","sent_to_bank":null,"expected_by":null,"source":"orders_db:#5412"}
+}

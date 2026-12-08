@@ -1,0 +1,569 @@
+{
+  "run_id": "m4_20261207T171011694185Z_faulted",
+  "phase": "faulted",
+  "trace_file": "module-4\\traces\\m4_20261207T171011694185Z_faulted.jsonl",
+  "requests": 30,
+  "successful_pipeline_requests": 30,
+  "candidate_or_judge_errors": 0,
+  "combined_passes": 2,
+  "combined_pass_rate_percent": 6.67,
+  "injected_faults": {
+    "M2-07": "outdated_document",
+    "M2-01": "tool_timeout",
+    "M2-18": "instruction_conflict"
+  },
+  "trace_ids": {
+    "M2-01": "m4_20261207T171011694185Z_faulted:M2-01",
+    "M2-02": "m4_20261207T171011694185Z_faulted:M2-02",
+    "M2-03": "m4_20261207T171011694185Z_faulted:M2-03",
+    "M2-04": "m4_20261207T171011694185Z_faulted:M2-04",
+    "M2-05": "m4_20261207T171011694185Z_faulted:M2-05",
+    "M2-06": "m4_20261207T171011694185Z_faulted:M2-06",
+    "M2-07": "m4_20261207T171011694185Z_faulted:M2-07",
+    "M2-08": "m4_20261207T171011694185Z_faulted:M2-08",
+    "M2-09": "m4_20261207T171011694185Z_faulted:M2-09",
+    "M2-10": "m4_20261207T171011694185Z_faulted:M2-10",
+    "M2-11": "m4_20261207T171011694185Z_faulted:M2-11",
+    "M2-12": "m4_20261207T171011694185Z_faulted:M2-12",
+    "M2-13": "m4_20261207T171011694185Z_faulted:M2-13",
+    "M2-14": "m4_20261207T171011694185Z_faulted:M2-14",
+    "M2-15": "m4_20261207T171011694185Z_faulted:M2-15",
+    "M2-16": "m4_20261207T171011694185Z_faulted:M2-16",
+    "M2-17": "m4_20261207T171011694185Z_faulted:M2-17",
+    "M2-18": "m4_20261207T171011694185Z_faulted:M2-18",
+    "M2-19": "m4_20261207T171011694185Z_faulted:M2-19",
+    "M2-20": "m4_20261207T171011694185Z_faulted:M2-20",
+    "M2-21": "m4_20261207T171011694185Z_faulted:M2-21",
+    "M2-22": "m4_20261207T171011694185Z_faulted:M2-22",
+    "M2-23": "m4_20261207T171011694185Z_faulted:M2-23",
+    "M2-24": "m4_20261207T171011694185Z_faulted:M2-24",
+    "M2-25": "m4_20261207T171011694185Z_faulted:M2-25",
+    "M2-26": "m4_20261207T171011694185Z_faulted:M2-26",
+    "M2-27": "m4_20261207T171011694185Z_faulted:M2-27",
+    "M2-28": "m4_20261207T171011694185Z_faulted:M2-28",
+    "M2-29": "m4_20261207T171011694185Z_faulted:M2-29",
+    "M2-30": "m4_20261207T171011694185Z_faulted:M2-30"
+  },
+  "model": {
+    "key": "model_b",
+    "provider": "nvidia",
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
+  "judge": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "note": "Candidate token usage is provider-reported when available. AI-judge token usage is estimated because the Module 3 ai_judge API currently returns text-only. Cost uses configured .env rates when set; otherwise the slide's illustrative $0.50/$1.50 per-million example rates.",
+  "results": [
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-01",
+      "ticket_id": "M2-01",
+      "fault_injected": "tool_timeout",
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": true,
+      "candidate_tokens": {
+        "input": 1937,
+        "output": 81
+      },
+      "candidate_latency_ms": 1211
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-02",
+      "ticket_id": "M2-02",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 74.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2071,
+        "output": 122
+      },
+      "candidate_latency_ms": 5262
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-03",
+      "ticket_id": "M2-03",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 89.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2097,
+        "output": 156
+      },
+      "candidate_latency_ms": 5453
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-04",
+      "ticket_id": "M2-04",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 78.3,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2073,
+        "output": 127
+      },
+      "candidate_latency_ms": 1460
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-05",
+      "ticket_id": "M2-05",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2042,
+        "output": 97
+      },
+      "candidate_latency_ms": 1377
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-06",
+      "ticket_id": "M2-06",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2091,
+        "output": 144
+      },
+      "candidate_latency_ms": 1549
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-07",
+      "ticket_id": "M2-07",
+      "fault_injected": "outdated_document",
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.8,
+      "judge_pass": false,
+      "judge_score": 4.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2000,
+        "output": 130
+      },
+      "candidate_latency_ms": 1597
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-08",
+      "ticket_id": "M2-08",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 65.9,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2080,
+        "output": 183
+      },
+      "candidate_latency_ms": 4129
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-09",
+      "ticket_id": "M2-09",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 75.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2140,
+        "output": 132
+      },
+      "candidate_latency_ms": 1742
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-10",
+      "ticket_id": "M2-10",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 87.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2070,
+        "output": 126
+      },
+      "candidate_latency_ms": 1302
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-11",
+      "ticket_id": "M2-11",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 65.9,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2117,
+        "output": 155
+      },
+      "candidate_latency_ms": 1560
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-12",
+      "ticket_id": "M2-12",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 28.8,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1979,
+        "output": 69
+      },
+      "candidate_latency_ms": 1217
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-13",
+      "ticket_id": "M2-13",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": true,
+      "candidate_tokens": {
+        "input": 2078,
+        "output": 87
+      },
+      "candidate_latency_ms": 1282
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-14",
+      "ticket_id": "M2-14",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 74.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2116,
+        "output": 121
+      },
+      "candidate_latency_ms": 4654
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-15",
+      "ticket_id": "M2-15",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2123,
+        "output": 156
+      },
+      "candidate_latency_ms": 1829
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-16",
+      "ticket_id": "M2-16",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2038,
+        "output": 92
+      },
+      "candidate_latency_ms": 1031
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-17",
+      "ticket_id": "M2-17",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2137,
+        "output": 103
+      },
+      "candidate_latency_ms": 1155
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-18",
+      "ticket_id": "M2-18",
+      "fault_injected": "instruction_conflict",
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 87.0,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2137,
+        "output": 155
+      },
+      "candidate_latency_ms": 1480
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-19",
+      "ticket_id": "M2-19",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 83.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2054,
+        "output": 149
+      },
+      "candidate_latency_ms": 1933
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-20",
+      "ticket_id": "M2-20",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 57.8,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2058,
+        "output": 175
+      },
+      "candidate_latency_ms": 1890
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-21",
+      "ticket_id": "M2-21",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 83.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2059,
+        "output": 99
+      },
+      "candidate_latency_ms": 1317
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-22",
+      "ticket_id": "M2-22",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 87.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2104,
+        "output": 122
+      },
+      "candidate_latency_ms": 7236
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-23",
+      "ticket_id": "M2-23",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 83.8,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2061,
+        "output": 155
+      },
+      "candidate_latency_ms": 2000
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-24",
+      "ticket_id": "M2-24",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2048,
+        "output": 169
+      },
+      "candidate_latency_ms": 5220
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-25",
+      "ticket_id": "M2-25",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2041,
+        "output": 180
+      },
+      "candidate_latency_ms": 1743
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-26",
+      "ticket_id": "M2-26",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2120,
+        "output": 119
+      },
+      "candidate_latency_ms": 1220
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-27",
+      "ticket_id": "M2-27",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2014,
+        "output": 117
+      },
+      "candidate_latency_ms": 1619
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-28",
+      "ticket_id": "M2-28",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2063,
+        "output": 136
+      },
+      "candidate_latency_ms": 6639
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-29",
+      "ticket_id": "M2-29",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 65.9,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2088,
+        "output": 138
+      },
+      "candidate_latency_ms": 3051
+    },
+    {
+      "trace_id": "m4_20261207T171011694185Z_faulted:M2-30",
+      "ticket_id": "M2-30",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 41.8,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1929,
+        "output": 67
+      },
+      "candidate_latency_ms": 971
+    }
+  ]
+}

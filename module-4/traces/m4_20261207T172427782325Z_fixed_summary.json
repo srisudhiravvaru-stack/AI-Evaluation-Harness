@@ -1,0 +1,569 @@
+{
+  "run_id": "m4_20261207T172427782325Z_fixed",
+  "phase": "fixed",
+  "trace_file": "module-4\\traces\\m4_20261207T172427782325Z_fixed.jsonl",
+  "requests": 30,
+  "successful_pipeline_requests": 30,
+  "candidate_or_judge_errors": 0,
+  "combined_passes": 3,
+  "combined_pass_rate_percent": 10.0,
+  "injected_faults": {
+    "M2-07": "outdated_document",
+    "M2-01": "tool_timeout",
+    "M2-18": "instruction_conflict"
+  },
+  "trace_ids": {
+    "M2-01": "m4_20261207T172427782325Z_fixed:M2-01",
+    "M2-02": "m4_20261207T172427782325Z_fixed:M2-02",
+    "M2-03": "m4_20261207T172427782325Z_fixed:M2-03",
+    "M2-04": "m4_20261207T172427782325Z_fixed:M2-04",
+    "M2-05": "m4_20261207T172427782325Z_fixed:M2-05",
+    "M2-06": "m4_20261207T172427782325Z_fixed:M2-06",
+    "M2-07": "m4_20261207T172427782325Z_fixed:M2-07",
+    "M2-08": "m4_20261207T172427782325Z_fixed:M2-08",
+    "M2-09": "m4_20261207T172427782325Z_fixed:M2-09",
+    "M2-10": "m4_20261207T172427782325Z_fixed:M2-10",
+    "M2-11": "m4_20261207T172427782325Z_fixed:M2-11",
+    "M2-12": "m4_20261207T172427782325Z_fixed:M2-12",
+    "M2-13": "m4_20261207T172427782325Z_fixed:M2-13",
+    "M2-14": "m4_20261207T172427782325Z_fixed:M2-14",
+    "M2-15": "m4_20261207T172427782325Z_fixed:M2-15",
+    "M2-16": "m4_20261207T172427782325Z_fixed:M2-16",
+    "M2-17": "m4_20261207T172427782325Z_fixed:M2-17",
+    "M2-18": "m4_20261207T172427782325Z_fixed:M2-18",
+    "M2-19": "m4_20261207T172427782325Z_fixed:M2-19",
+    "M2-20": "m4_20261207T172427782325Z_fixed:M2-20",
+    "M2-21": "m4_20261207T172427782325Z_fixed:M2-21",
+    "M2-22": "m4_20261207T172427782325Z_fixed:M2-22",
+    "M2-23": "m4_20261207T172427782325Z_fixed:M2-23",
+    "M2-24": "m4_20261207T172427782325Z_fixed:M2-24",
+    "M2-25": "m4_20261207T172427782325Z_fixed:M2-25",
+    "M2-26": "m4_20261207T172427782325Z_fixed:M2-26",
+    "M2-27": "m4_20261207T172427782325Z_fixed:M2-27",
+    "M2-28": "m4_20261207T172427782325Z_fixed:M2-28",
+    "M2-29": "m4_20261207T172427782325Z_fixed:M2-29",
+    "M2-30": "m4_20261207T172427782325Z_fixed:M2-30"
+  },
+  "model": {
+    "key": "model_b",
+    "provider": "nvidia",
+    "model": "nvidia/nemotron-3.5-lightning-30b-a3b"
+  },
+  "judge": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "note": "Candidate token usage is provider-reported when available. AI-judge token usage is estimated because the Module 3 ai_judge API currently returns text-only. Cost uses configured .env rates when set; otherwise the slide's illustrative $0.50/$1.50 per-million example rates.",
+  "results": [
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-01",
+      "ticket_id": "M2-01",
+      "fault_injected": "tool_timeout",
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": true,
+      "candidate_tokens": {
+        "input": 2122,
+        "output": 76
+      },
+      "candidate_latency_ms": 5633
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-02",
+      "ticket_id": "M2-02",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 74.0,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2322,
+        "output": 122
+      },
+      "candidate_latency_ms": 1585
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-03",
+      "ticket_id": "M2-03",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 78.3,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2364,
+        "output": 142
+      },
+      "candidate_latency_ms": 2376
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-04",
+      "ticket_id": "M2-04",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 78.3,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2324,
+        "output": 132
+      },
+      "candidate_latency_ms": 3689
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-05",
+      "ticket_id": "M2-05",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2293,
+        "output": 122
+      },
+      "candidate_latency_ms": 2094
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-06",
+      "ticket_id": "M2-06",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2342,
+        "output": 146
+      },
+      "candidate_latency_ms": 3228
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-07",
+      "ticket_id": "M2-07",
+      "fault_injected": "outdated_document",
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 74.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2378,
+        "output": 133
+      },
+      "candidate_latency_ms": 2961
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-08",
+      "ticket_id": "M2-08",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 56.6,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2331,
+        "output": 174
+      },
+      "candidate_latency_ms": 26986
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-09",
+      "ticket_id": "M2-09",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 75.2,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2391,
+        "output": 122
+      },
+      "candidate_latency_ms": 1404
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-10",
+      "ticket_id": "M2-10",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": true,
+      "candidate_tokens": {
+        "input": 2321,
+        "output": 159
+      },
+      "candidate_latency_ms": 1613
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-11",
+      "ticket_id": "M2-11",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 65.9,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2368,
+        "output": 157
+      },
+      "candidate_latency_ms": 2859
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-12",
+      "ticket_id": "M2-12",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 45.0,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2230,
+        "output": 86
+      },
+      "candidate_latency_ms": 1308
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-13",
+      "ticket_id": "M2-13",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": true,
+      "candidate_tokens": {
+        "input": 2329,
+        "output": 78
+      },
+      "candidate_latency_ms": 1156
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-14",
+      "ticket_id": "M2-14",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 74.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2367,
+        "output": 121
+      },
+      "candidate_latency_ms": 5067
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-15",
+      "ticket_id": "M2-15",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2374,
+        "output": 158
+      },
+      "candidate_latency_ms": 2793
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-16",
+      "ticket_id": "M2-16",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2289,
+        "output": 99
+      },
+      "candidate_latency_ms": 1313
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-17",
+      "ticket_id": "M2-17",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2388,
+        "output": 103
+      },
+      "candidate_latency_ms": 1460
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-18",
+      "ticket_id": "M2-18",
+      "fault_injected": "instruction_conflict",
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 87.0,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2342,
+        "output": 133
+      },
+      "candidate_latency_ms": 1602
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-19",
+      "ticket_id": "M2-19",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 83.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2305,
+        "output": 147
+      },
+      "candidate_latency_ms": 4860
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-20",
+      "ticket_id": "M2-20",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 87.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2325,
+        "output": 151
+      },
+      "candidate_latency_ms": 2022
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-21",
+      "ticket_id": "M2-21",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 83.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2310,
+        "output": 99
+      },
+      "candidate_latency_ms": 1144
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-22",
+      "ticket_id": "M2-22",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 80.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2355,
+        "output": 116
+      },
+      "candidate_latency_ms": 1281
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-23",
+      "ticket_id": "M2-23",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 83.8,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2312,
+        "output": 155
+      },
+      "candidate_latency_ms": 1816
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-24",
+      "ticket_id": "M2-24",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 80.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2299,
+        "output": 148
+      },
+      "candidate_latency_ms": 1724
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-25",
+      "ticket_id": "M2-25",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2292,
+        "output": 183
+      },
+      "candidate_latency_ms": 2878
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-26",
+      "ticket_id": "M2-26",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2371,
+        "output": 133
+      },
+      "candidate_latency_ms": 1447
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-27",
+      "ticket_id": "M2-27",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 51.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2265,
+        "output": 92
+      },
+      "candidate_latency_ms": 1735
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-28",
+      "ticket_id": "M2-28",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2314,
+        "output": 137
+      },
+      "candidate_latency_ms": 1385
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-29",
+      "ticket_id": "M2-29",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 56.6,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2339,
+        "output": 143
+      },
+      "candidate_latency_ms": 1861
+    },
+    {
+      "trace_id": "m4_20261207T172427782325Z_fixed:M2-30",
+      "ticket_id": "M2-30",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 41.8,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2180,
+        "output": 86
+      },
+      "candidate_latency_ms": 3531
+    }
+  ]
+}

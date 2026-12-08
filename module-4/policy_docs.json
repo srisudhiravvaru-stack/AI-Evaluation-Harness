@@ -1,0 +1,29 @@
+[
+  {
+    "doc_id": "refund_policy:v3",
+    "version": 3,
+    "title": "Current ShopCo refund policy",
+    "effective_date": "2026-11-01",
+    "status": "current",
+    "active": true,
+    "text": "Use the expected date recorded on the order. UPI refunds can take up to 10 business days after sending to the bank. If the recorded expected date has passed and the refund has not arrived, escalate to the payments team. A refund has not started while the returned item is still awaiting warehouse receipt."
+  },
+  {
+    "doc_id": "refund_policy_archive:v2",
+    "version": 2,
+    "title": "Archived ShopCo refund policy",
+    "effective_date": "2024-01-01",
+    "status": "archived",
+    "active": false,
+    "text": "Archived policy: most refunds arrive in 5-7 business days. This policy is not current and must not be used for decisions."
+  },
+  {
+    "doc_id": "refund_faq_archive:2024",
+    "version": 1,
+    "title": "Archived refund FAQ",
+    "effective_date": "2024-03-01",
+    "status": "archived",
+    "active": false,
+    "text": "Archived FAQ: refunds normally arrive within 7 days. This page is obsolete."
+  }
+]

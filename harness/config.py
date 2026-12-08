@@ -20,14 +20,14 @@ def load_settings() -> dict:
     model_a = ModelSpec("model_a", os.getenv("MODEL_A_PROVIDER", "gemini").strip().lower(),
                         os.getenv("MODEL_A_NAME", "gemini-3.8-flash").strip(),
                         os.getenv("MODEL_A_LABEL", "Gemini 3.8 Flash").strip())
-    model_b = ModelSpec("model_b", os.getenv("MODEL_B_PROVIDER", "groq").strip().lower(),
-                        os.getenv("MODEL_B_NAME", "openai/gpt-oss-20b").strip(),
-                        os.getenv("MODEL_B_LABEL", "Groq GPT-OSS 20B").strip())
+    model_b = ModelSpec("model_b", os.getenv("MODEL_B_PROVIDER", "nvidia").strip().lower(),
+                        os.getenv("MODEL_B_NAME", "nvidia/nemotron-3-super-120b-a12b").strip(),
+                        os.getenv("MODEL_B_LABEL", "NVIDIA Nemotron 3 Super 120B A12B").strip())
     judge_provider = os.getenv("JUDGE_PROVIDER", "groq").strip().lower()
     judge_model = os.getenv("JUDGE_MODEL", "openai/gpt-oss-120b").strip()
-    candidate_providers = {"gemini", "groq", "openrouter"}
+    candidate_providers = {"gemini", "groq", "openrouter", "nvidia"}
     if model_a.provider not in candidate_providers or model_b.provider not in candidate_providers:
-        raise ValueError("Candidate provider must be gemini, groq, or openrouter.")
+        raise ValueError("Candidate provider must be gemini, groq, openrouter, or nvidia.")
     if judge_provider not in {"gemini", "groq"}:
         raise ValueError("JUDGE_PROVIDER must be gemini or groq.")
     candidate_ids = {(m.provider, m.model.casefold()) for m in (model_a, model_b)}
@@ -60,6 +60,7 @@ def api_key_for(provider: str) -> str:
         "gemini": "GEMINI_API_KEY",
         "groq": "GROQ_API_KEY",
         "openrouter": "OPENROUTER_API_KEY",
+        "nvidia": "NVIDIA_API_KEY",
     }
     try:
         variable = key_variables[provider.strip().lower()]

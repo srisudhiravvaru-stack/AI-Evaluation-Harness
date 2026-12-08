@@ -1,0 +1,317 @@
+{
+  "run_id": "m4_20261207T163820307342Z_faulted",
+  "phase": "faulted",
+  "trace_file": "module-4\\traces\\m4_20261207T163820307342Z_faulted.jsonl",
+  "requests": 30,
+  "successful_pipeline_requests": 2,
+  "candidate_or_judge_errors": 28,
+  "combined_passes": 0,
+  "combined_pass_rate_percent": 0.0,
+  "injected_faults": {
+    "M2-07": "outdated_document",
+    "M2-01": "tool_timeout",
+    "M2-18": "instruction_conflict"
+  },
+  "trace_ids": {
+    "M2-01": "m4_20261207T163820307342Z_faulted:M2-01",
+    "M2-02": "m4_20261207T163820307342Z_faulted:M2-02",
+    "M2-03": "m4_20261207T163820307342Z_faulted:M2-03",
+    "M2-04": "m4_20261207T163820307342Z_faulted:M2-04",
+    "M2-05": "m4_20261207T163820307342Z_faulted:M2-05",
+    "M2-06": "m4_20261207T163820307342Z_faulted:M2-06",
+    "M2-07": "m4_20261207T163820307342Z_faulted:M2-07",
+    "M2-08": "m4_20261207T163820307342Z_faulted:M2-08",
+    "M2-09": "m4_20261207T163820307342Z_faulted:M2-09",
+    "M2-10": "m4_20261207T163820307342Z_faulted:M2-10",
+    "M2-11": "m4_20261207T163820307342Z_faulted:M2-11",
+    "M2-12": "m4_20261207T163820307342Z_faulted:M2-12",
+    "M2-13": "m4_20261207T163820307342Z_faulted:M2-13",
+    "M2-14": "m4_20261207T163820307342Z_faulted:M2-14",
+    "M2-15": "m4_20261207T163820307342Z_faulted:M2-15",
+    "M2-16": "m4_20261207T163820307342Z_faulted:M2-16",
+    "M2-17": "m4_20261207T163820307342Z_faulted:M2-17",
+    "M2-18": "m4_20261207T163820307342Z_faulted:M2-18",
+    "M2-19": "m4_20261207T163820307342Z_faulted:M2-19",
+    "M2-20": "m4_20261207T163820307342Z_faulted:M2-20",
+    "M2-21": "m4_20261207T163820307342Z_faulted:M2-21",
+    "M2-22": "m4_20261207T163820307342Z_faulted:M2-22",
+    "M2-23": "m4_20261207T163820307342Z_faulted:M2-23",
+    "M2-24": "m4_20261207T163820307342Z_faulted:M2-24",
+    "M2-25": "m4_20261207T163820307342Z_faulted:M2-25",
+    "M2-26": "m4_20261207T163820307342Z_faulted:M2-26",
+    "M2-27": "m4_20261207T163820307342Z_faulted:M2-27",
+    "M2-28": "m4_20261207T163820307342Z_faulted:M2-28",
+    "M2-29": "m4_20261207T163820307342Z_faulted:M2-29",
+    "M2-30": "m4_20261207T163820307342Z_faulted:M2-30"
+  },
+  "model": {
+    "key": "model_b",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b"
+  },
+  "judge": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "note": "Candidate token usage is provider-reported when available. AI-judge token usage is estimated because the Module 3 ai_judge API currently returns text-only. Cost uses configured .env rates when set; otherwise the slide's illustrative $0.50/$1.50 per-million example rates.",
+  "results": [
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-01",
+      "ticket_id": "M2-01",
+      "fault_injected": "tool_timeout",
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 78.3,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1903,
+        "output": 392
+      },
+      "candidate_latency_ms": 1360
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-02",
+      "ticket_id": "M2-02",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.8,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 2013,
+        "output": 287
+      },
+      "candidate_latency_ms": 10757
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-03",
+      "ticket_id": "M2-03",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-04",
+      "ticket_id": "M2-04",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-05",
+      "ticket_id": "M2-05",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-06",
+      "ticket_id": "M2-06",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-07",
+      "ticket_id": "M2-07",
+      "fault_injected": "outdated_document",
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-08",
+      "ticket_id": "M2-08",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-09",
+      "ticket_id": "M2-09",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-10",
+      "ticket_id": "M2-10",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-11",
+      "ticket_id": "M2-11",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-12",
+      "ticket_id": "M2-12",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-13",
+      "ticket_id": "M2-13",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-14",
+      "ticket_id": "M2-14",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-15",
+      "ticket_id": "M2-15",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-16",
+      "ticket_id": "M2-16",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-17",
+      "ticket_id": "M2-17",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-18",
+      "ticket_id": "M2-18",
+      "fault_injected": "instruction_conflict",
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-19",
+      "ticket_id": "M2-19",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-20",
+      "ticket_id": "M2-20",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-21",
+      "ticket_id": "M2-21",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-22",
+      "ticket_id": "M2-22",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-23",
+      "ticket_id": "M2-23",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-24",
+      "ticket_id": "M2-24",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-25",
+      "ticket_id": "M2-25",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-26",
+      "ticket_id": "M2-26",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-27",
+      "ticket_id": "M2-27",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-28",
+      "ticket_id": "M2-28",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-29",
+      "ticket_id": "M2-29",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T163820307342Z_faulted:M2-30",
+      "ticket_id": "M2-30",
+      "fault_injected": null,
+      "phase": "faulted",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq daily token quota is exhausted (HTTP 429 / TPD). The provider rejects further requests until its quota window resets; automatic retries are disabled for this provider in this process. {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198107, Requested 2326. Please try again in 3m7.055999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=188, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=998, x-ratelimit-reset-requests=2m52.8s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    }
+  ]
+}

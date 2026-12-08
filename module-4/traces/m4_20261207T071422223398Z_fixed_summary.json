@@ -1,0 +1,299 @@
+{
+  "run_id": "m4_20261207T071422223398Z_fixed",
+  "phase": "fixed",
+  "trace_file": "module-4\\traces\\m4_20261207T071422223398Z_fixed.jsonl",
+  "requests": 30,
+  "successful_pipeline_requests": 0,
+  "candidate_or_judge_errors": 30,
+  "combined_passes": 0,
+  "combined_pass_rate_percent": 0.0,
+  "injected_faults": {
+    "M2-07": "outdated_document",
+    "M2-01": "tool_timeout",
+    "M2-18": "instruction_conflict"
+  },
+  "trace_ids": {
+    "M2-01": "m4_20261207T071422223398Z_fixed:M2-01",
+    "M2-02": "m4_20261207T071422223398Z_fixed:M2-02",
+    "M2-03": "m4_20261207T071422223398Z_fixed:M2-03",
+    "M2-04": "m4_20261207T071422223398Z_fixed:M2-04",
+    "M2-05": "m4_20261207T071422223398Z_fixed:M2-05",
+    "M2-06": "m4_20261207T071422223398Z_fixed:M2-06",
+    "M2-07": "m4_20261207T071422223398Z_fixed:M2-07",
+    "M2-08": "m4_20261207T071422223398Z_fixed:M2-08",
+    "M2-09": "m4_20261207T071422223398Z_fixed:M2-09",
+    "M2-10": "m4_20261207T071422223398Z_fixed:M2-10",
+    "M2-11": "m4_20261207T071422223398Z_fixed:M2-11",
+    "M2-12": "m4_20261207T071422223398Z_fixed:M2-12",
+    "M2-13": "m4_20261207T071422223398Z_fixed:M2-13",
+    "M2-14": "m4_20261207T071422223398Z_fixed:M2-14",
+    "M2-15": "m4_20261207T071422223398Z_fixed:M2-15",
+    "M2-16": "m4_20261207T071422223398Z_fixed:M2-16",
+    "M2-17": "m4_20261207T071422223398Z_fixed:M2-17",
+    "M2-18": "m4_20261207T071422223398Z_fixed:M2-18",
+    "M2-19": "m4_20261207T071422223398Z_fixed:M2-19",
+    "M2-20": "m4_20261207T071422223398Z_fixed:M2-20",
+    "M2-21": "m4_20261207T071422223398Z_fixed:M2-21",
+    "M2-22": "m4_20261207T071422223398Z_fixed:M2-22",
+    "M2-23": "m4_20261207T071422223398Z_fixed:M2-23",
+    "M2-24": "m4_20261207T071422223398Z_fixed:M2-24",
+    "M2-25": "m4_20261207T071422223398Z_fixed:M2-25",
+    "M2-26": "m4_20261207T071422223398Z_fixed:M2-26",
+    "M2-27": "m4_20261207T071422223398Z_fixed:M2-27",
+    "M2-28": "m4_20261207T071422223398Z_fixed:M2-28",
+    "M2-29": "m4_20261207T071422223398Z_fixed:M2-29",
+    "M2-30": "m4_20261207T071422223398Z_fixed:M2-30"
+  },
+  "model": {
+    "key": "model_a",
+    "provider": "openrouter",
+    "model": "baidu/ernie-5.5-flash-preview:free"
+  },
+  "judge": {
+    "provider": "groq",
+    "model": "openai/gpt-oss-120b"
+  },
+  "note": "Candidate token usage is provider-reported when available. AI-judge token usage is estimated because the Module 3 ai_judge API currently returns text-only. Cost uses configured .env rates when set; otherwise the slide's illustrative $0.50/$1.50 per-million example rates.",
+  "results": [
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-01",
+      "ticket_id": "M2-01",
+      "fault_injected": "tool_timeout",
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-02",
+      "ticket_id": "M2-02",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-03",
+      "ticket_id": "M2-03",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-04",
+      "ticket_id": "M2-04",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-05",
+      "ticket_id": "M2-05",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-06",
+      "ticket_id": "M2-06",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-07",
+      "ticket_id": "M2-07",
+      "fault_injected": "outdated_document",
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-08",
+      "ticket_id": "M2-08",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-09",
+      "ticket_id": "M2-09",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-10",
+      "ticket_id": "M2-10",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-11",
+      "ticket_id": "M2-11",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-12",
+      "ticket_id": "M2-12",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-13",
+      "ticket_id": "M2-13",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-14",
+      "ticket_id": "M2-14",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-15",
+      "ticket_id": "M2-15",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-16",
+      "ticket_id": "M2-16",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-17",
+      "ticket_id": "M2-17",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-18",
+      "ticket_id": "M2-18",
+      "fault_injected": "instruction_conflict",
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-19",
+      "ticket_id": "M2-19",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-20",
+      "ticket_id": "M2-20",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-21",
+      "ticket_id": "M2-21",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-22",
+      "ticket_id": "M2-22",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-23",
+      "ticket_id": "M2-23",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-24",
+      "ticket_id": "M2-24",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-25",
+      "ticket_id": "M2-25",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-26",
+      "ticket_id": "M2-26",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-27",
+      "ticket_id": "M2-27",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-28",
+      "ticket_id": "M2-28",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-29",
+      "ticket_id": "M2-29",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    },
+    {
+      "trace_id": "m4_20261207T071422223398Z_fixed:M2-30",
+      "ticket_id": "M2-30",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider openrouter HTTP 404: {\"error\":{\"message\":\"This model is unavailable for free. The paid version is available now - use this slug instead: baidu/ernie-5.5-flash-preview\",\"code\":404},\"user_id\":\"org_3LaunhHAJhUMLdUGMTT2LwQ0HVj\"}"
+    }
+  ]
+}

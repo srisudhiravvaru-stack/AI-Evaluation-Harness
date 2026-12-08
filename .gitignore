@@ -10,3 +10,14 @@ results/*.csv
 results/*.md
 !results/.gitkeep
 .backups/
+
+# Module 4 delivery artifacts (patch zips, installers, backups): not part of the project
+*.zip
+/backups/
+/module4_*/
+/m4_*/
+/ai_judge_parser_patch/
+/nvidia_provider_integration/
+/nvidia_provider_thinking_hotfix/
+/module-4/apply_*.py
+/Module4_*.md

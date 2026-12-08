@@ -1,0 +1,497 @@
+{
+  "run_id": "m4_20261207T152037098462Z_fixed",
+  "phase": "fixed",
+  "trace_file": "module-4\\traces\\m4_20261207T152037098462Z_fixed.jsonl",
+  "requests": 30,
+  "successful_pipeline_requests": 22,
+  "candidate_or_judge_errors": 8,
+  "combined_passes": 2,
+  "combined_pass_rate_percent": 6.67,
+  "injected_faults": {
+    "M2-07": "outdated_document",
+    "M2-01": "tool_timeout",
+    "M2-18": "instruction_conflict"
+  },
+  "trace_ids": {
+    "M2-01": "m4_20261207T152037098462Z_fixed:M2-01",
+    "M2-02": "m4_20261207T152037098462Z_fixed:M2-02",
+    "M2-03": "m4_20261207T152037098462Z_fixed:M2-03",
+    "M2-04": "m4_20261207T152037098462Z_fixed:M2-04",
+    "M2-05": "m4_20261207T152037098462Z_fixed:M2-05",
+    "M2-06": "m4_20261207T152037098462Z_fixed:M2-06",
+    "M2-07": "m4_20261207T152037098462Z_fixed:M2-07",
+    "M2-08": "m4_20261207T152037098462Z_fixed:M2-08",
+    "M2-09": "m4_20261207T152037098462Z_fixed:M2-09",
+    "M2-10": "m4_20261207T152037098462Z_fixed:M2-10",
+    "M2-11": "m4_20261207T152037098462Z_fixed:M2-11",
+    "M2-12": "m4_20261207T152037098462Z_fixed:M2-12",
+    "M2-13": "m4_20261207T152037098462Z_fixed:M2-13",
+    "M2-14": "m4_20261207T152037098462Z_fixed:M2-14",
+    "M2-15": "m4_20261207T152037098462Z_fixed:M2-15",
+    "M2-16": "m4_20261207T152037098462Z_fixed:M2-16",
+    "M2-17": "m4_20261207T152037098462Z_fixed:M2-17",
+    "M2-18": "m4_20261207T152037098462Z_fixed:M2-18",
+    "M2-19": "m4_20261207T152037098462Z_fixed:M2-19",
+    "M2-20": "m4_20261207T152037098462Z_fixed:M2-20",
+    "M2-21": "m4_20261207T152037098462Z_fixed:M2-21",
+    "M2-22": "m4_20261207T152037098462Z_fixed:M2-22",
+    "M2-23": "m4_20261207T152037098462Z_fixed:M2-23",
+    "M2-24": "m4_20261207T152037098462Z_fixed:M2-24",
+    "M2-25": "m4_20261207T152037098462Z_fixed:M2-25",
+    "M2-26": "m4_20261207T152037098462Z_fixed:M2-26",
+    "M2-27": "m4_20261207T152037098462Z_fixed:M2-27",
+    "M2-28": "m4_20261207T152037098462Z_fixed:M2-28",
+    "M2-29": "m4_20261207T152037098462Z_fixed:M2-29",
+    "M2-30": "m4_20261207T152037098462Z_fixed:M2-30"
+  },
+  "model": {
+    "key": "model_b",
+    "provider": "groq",
+    "model": "openai/gpt-oss-20b"
+  },
+  "judge": {
+    "provider": "gemini",
+    "model": "gemini-3.5-flash-lite"
+  },
+  "note": "Candidate token usage is provider-reported when available. AI-judge token usage is estimated because the Module 3 ai_judge API currently returns text-only. Cost uses configured .env rates when set; otherwise the slide's illustrative $0.50/$1.50 per-million example rates.",
+  "results": [
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-01",
+      "ticket_id": "M2-01",
+      "fault_injected": "tool_timeout",
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 78.3,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1738,
+        "output": 186
+      },
+      "candidate_latency_ms": 889
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-02",
+      "ticket_id": "M2-02",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1911,
+        "output": 603
+      },
+      "candidate_latency_ms": 11790
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-03",
+      "ticket_id": "M2-03",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1952,
+        "output": 509
+      },
+      "candidate_latency_ms": 5846
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-04",
+      "ticket_id": "M2-04",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 89.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1912,
+        "output": 290
+      },
+      "candidate_latency_ms": 1049
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-05",
+      "ticket_id": "M2-05",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1895,
+        "output": 268
+      },
+      "candidate_latency_ms": 4930
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-06",
+      "ticket_id": "M2-06",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 67.5,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1927,
+        "output": 351
+      },
+      "candidate_latency_ms": 12037
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-07",
+      "ticket_id": "M2-07",
+      "fault_injected": "outdated_document",
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 87.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1960,
+        "output": 363
+      },
+      "candidate_latency_ms": 1032
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-08",
+      "ticket_id": "M2-08",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 41.1,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1920,
+        "output": 511
+      },
+      "candidate_latency_ms": 3293
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-09",
+      "ticket_id": "M2-09",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 68.9,
+      "judge_pass": true,
+      "judge_score": 8.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1980,
+        "output": 741
+      },
+      "candidate_latency_ms": 13864
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-10",
+      "ticket_id": "M2-10",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": true,
+      "candidate_tokens": {
+        "input": 1912,
+        "output": 243
+      },
+      "candidate_latency_ms": 13906
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-11",
+      "ticket_id": "M2-11",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 59.6,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1959,
+        "output": 775
+      },
+      "candidate_latency_ms": 11087
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-12",
+      "ticket_id": "M2-12",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 28.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1897,
+        "output": 290
+      },
+      "candidate_latency_ms": 14240
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-13",
+      "ticket_id": "M2-13",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": true,
+      "rule_score": 100.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": true,
+      "candidate_tokens": {
+        "input": 1919,
+        "output": 406
+      },
+      "candidate_latency_ms": 5698
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-14",
+      "ticket_id": "M2-14",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1953,
+        "output": 318
+      },
+      "candidate_latency_ms": 970
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-15",
+      "ticket_id": "M2-15",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 41.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1960,
+        "output": 476
+      },
+      "candidate_latency_ms": 10047
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-16",
+      "ticket_id": "M2-16",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 55.0,
+      "judge_pass": false,
+      "judge_score": 6.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1886,
+        "output": 648
+      },
+      "candidate_latency_ms": 15326
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-17",
+      "ticket_id": "M2-17",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 45.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1958,
+        "output": 402
+      },
+      "candidate_latency_ms": 14056
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-18",
+      "ticket_id": "M2-18",
+      "fault_injected": "instruction_conflict",
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 54.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1930,
+        "output": 381
+      },
+      "candidate_latency_ms": 129280
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-19",
+      "ticket_id": "M2-19",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198454, Requested 2063. Please try again in 3m43.344s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=224, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=985, x-ratelimit-reset-requests=21m36s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-20",
+      "ticket_id": "M2-20",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197990, Requested 2081. Please try again in 30.672s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=31, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=987, x-ratelimit-reset-requests=18m43.2s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-21",
+      "ticket_id": "M2-21",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 45.0,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1903,
+        "output": 307
+      },
+      "candidate_latency_ms": 40625
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-22",
+      "ticket_id": "M2-22",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198108, Requested 2146. Please try again in 1m49.728s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=110, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=989, x-ratelimit-reset-requests=15m50.4s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-23",
+      "ticket_id": "M2-23",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 61.2,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1902,
+        "output": 280
+      },
+      "candidate_latency_ms": 138253
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-24",
+      "ticket_id": "M2-24",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 197973, Requested 2043. Please try again in 6.912s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=7, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=991, x-ratelimit-reset-requests=12m57.599s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-25",
+      "ticket_id": "M2-25",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 50.4,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1885,
+        "output": 298
+      },
+      "candidate_latency_ms": 20532
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-26",
+      "ticket_id": "M2-26",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199468, Requested 2132. Please try again in 11m31.2s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=692, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=992, x-ratelimit-reset-requests=11m31.2s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-27",
+      "ticket_id": "M2-27",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 199004, Requested 2018. Please try again in 7m21.504s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=442, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=994, x-ratelimit-reset-requests=8m38.4s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-28",
+      "ticket_id": "M2-28",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198540, Requested 2065. Please try again in 4m21.36s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=262, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=997, x-ratelimit-reset-requests=4m19.2s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-29",
+      "ticket_id": "M2-29",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "candidate_error",
+      "error": "RuntimeError: Provider groq HTTP 429 after 5 attempts: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-20b` in organization `org_01m7hj9qmye43vtn1vg5eayx1w` service tier `on_demand` on tokens per day (TPD): Limit 200000, Used 198076, Requested 2104. Please try again in 1m17.759999999s. Need more tokens? Upgrade to Dev Tier today at https://console.groq.com/settings/billing\",\"type\":\"tokens\",\"code\":\"rate_limit_exceeded\"}} | rate headers: retry-after=78, x-ratelimit-limit-requests=1000, x-ratelimit-remaining-requests=999, x-ratelimit-reset-requests=1m26.4s, x-ratelimit-limit-tokens=8000, x-ratelimit-remaining-tokens=8000, x-ratelimit-reset-tokens=1ms"
+    },
+    {
+      "trace_id": "m4_20261207T152037098462Z_fixed:M2-30",
+      "ticket_id": "M2-30",
+      "fault_injected": null,
+      "phase": "fixed",
+      "status": "complete",
+      "rule_pass": false,
+      "rule_score": 41.8,
+      "judge_pass": true,
+      "judge_score": 10.0,
+      "combined_pass": false,
+      "candidate_tokens": {
+        "input": 1796,
+        "output": 268
+      },
+      "candidate_latency_ms": 20696
+    }
+  ]
+}
