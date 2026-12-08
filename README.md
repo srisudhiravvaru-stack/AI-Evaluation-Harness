@@ -183,3 +183,7 @@ To retry only failed candidate generations and failed judge calls in an existing
 The resume command reuses saved candidate answers when only the judge failed, preserves fully scored attempts, and only retries attempts with a provider error or judge error. It rewrites the existing run's outputs/transcripts atomically and regenerates the report. It does not modify the pre-registered pass thresholds or Module 2 prompt snapshot.
 
 The deterministic grader also supports approved phrase alternatives for selected rubric facts (for example, "cannot expedite" versus "cannot promise a faster refund"). Exact output-schema checks remain strict: `expected_by` must be an ISO date, and expected provenance identifiers must match the ticket's gold sources.
+
+## Module 4: AI Observability and Debugging
+
+Tracing on every pipeline step, three planted faults (outdated document, tool timeout, conflicting instructions), diagnoses, ten trace-derived test cases and before/after eval scores are in [module-4/README.md](module-4/README.md). Run `python module-4/analyze_traces.py --check` to re-check every number against the saved traces.
